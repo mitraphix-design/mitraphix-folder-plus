@@ -1,5 +1,7 @@
 # Mitraphix Folder+ 📁 | v1.3.1 Stable
 
+[![Download Latest Release](https://img.shields.io/badge/📥_Download-Latest_Release-2ea44f?style=for-the-badge)](https://gitlab.com/mitraphix/mitraphix-folder-plus/-/releases)
+
 **Stop wasting time creating folders manually.** Mitraphix Folder+ is a professional automation tool designed for Graphic Designers, Logistics Professionals, and IT Administrators. Whether you are organizing design assets, managing shipment records, or structuring server directories, Folder+ eliminates digital clutter by generating bulk folders and deploying complex project templates with a single click.
 
 Built by **[Mitraphix Design](https://gitlab.com/mitraphix)**, this tool is optimized for precision, speed, and seamless integration into your daily workflow.
