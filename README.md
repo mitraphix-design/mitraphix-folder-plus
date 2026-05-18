@@ -2,7 +2,7 @@
 
 **Stop wasting time creating folders manually.** Mitraphix Folder+ is a professional automation tool designed for Graphic Designers, Logistics Professionals, and IT Administrators. Whether you are organizing design assets, managing shipment records, or structuring server directories, Folder+ eliminates digital clutter by generating bulk folders and deploying complex project templates with a single click.
 
-Built by **[Mitraphix Design](https://github.com/mitraphix)**, this tool is optimized for precision, speed, and seamless integration into your daily workflow.
+Built by **[Mitraphix Design](https://gitlab.com/mitraphix)**, this tool is optimized for precision, speed, and seamless integration into your daily workflow.
 
 ---
 
@@ -41,10 +41,10 @@ Folder+ operates silently in the background. Navigate to any directory in Window
 
 ## 📥 Installation
 
-1.  Go to the [Releases](../../releases) page.
-2.  Download the latest `Mitraphix_FolderPlus_Setup_v1.3.1.exe`.
-3.  Run the installer. It will automatically close any running instance and update the files.
-4.  Right-click inside any folder to see the **Folder+** and **New+** context menu options, or use the global shortcuts.
+1. Go to the **Deploy > Releases** section in the left sidebar of this GitLab repository.
+2. Download the latest `Mitraphix_FolderPlus_Setup_v1.3.1.exe`.
+3. Run the installer. It will automatically close any running instance and update the files.
+4. Right-click inside any folder to see the **Folder+** and **New+** context menu options, or use the global shortcuts.
 
 ---
 
