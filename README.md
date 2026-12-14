@@ -7,6 +7,11 @@
 Built by **[Mitraphix Design](https://gitlab.com/mitraphix)**, this tool is optimized for precision, speed, and seamless integration into your daily workflow.
 
 ---
+## 🎬 Video Demonstration
+
+[![Mitraphix Folder+ Video Demonstration](https://img.youtube.com/vi/yehjw3Y3PDs/hqdefault.jpg)](https://youtu.be/yehjw3Y3PDs)
+
+Click the thumbnail above to watch the demonstration on YouTube.
 
 ## 🚀 What's New in v1.3.1
 
